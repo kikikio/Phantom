@@ -1,0 +1,15 @@
+{
+  "width": 32,
+  "operation": "conditional_reset",
+  "threshold": 100,
+  "input_port": 0,
+  "forward_port": 1,
+  "export_port": 2,
+  "recirculation_port": 3,
+  "epoch_us": 1000000,
+  "input_packets_per_second": 400,
+  "maximum_frame_bytes": 128,
+  "recirculation_bandwidth_bps": 10240000,
+  "recirculation_buffer_bytes": 65536,
+  "export_bandwidth_bps": 108000
+}
